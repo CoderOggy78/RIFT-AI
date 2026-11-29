@@ -1,0 +1,208 @@
+/* RIFT: Design System & Tactile Editorial Tokens */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: rgba(37, 33, 34, 0.08);
+  }
+  
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #F4F0EC;
+    color: #252122;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    overscroll-behavior-y: none;
+  }
+
+  /* Refined, quiet editorial scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #D8D2C9;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #BCB5AA;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter Tight', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  code, pre, kbd {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Unslopped, tactile button & component utilities */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.125rem;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #FFFFFF;
+  background-color: #7F52FF;
+  border-radius: 9999px;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 2px 0 rgba(127, 82, 255, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: #6C3EF8;
+  transform: translateY(-0.5px);
+  box-shadow: 0 4px 12px 0 rgba(127, 82, 255, 0.25);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.125rem;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #F4F0EC;
+  background-color: #252122;
+  border-radius: 9999px;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+}
+
+.btn-dark:hover {
+  background-color: #000000;
+  transform: translateY(-0.5px);
+  box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.15);
+}
+
+.btn-dark:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1.125rem;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #252122;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.btn-secondary:hover {
+  background-color: #EBE6E0;
+  border-color: rgba(0, 0, 0, 0.12);
+  transform: translateY(-0.5px);
+}
+
+.btn-secondary:active {
+  transform: scale(0.98);
+}
+
+/* Glass & Card styles */
+.pill-navbar {
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.card-warm {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  box-shadow: 0 2px 12px -2px rgba(37, 33, 34, 0.04);
+}
+
+.card-dark {
+  background-color: #252122;
+  color: #F4F0EC;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px;
+  box-shadow: 0 12px 32px -4px rgba(37, 33, 34, 0.12);
+}
+
+.card-antigravity {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 1rem;
+  box-shadow: 0 2px 12px -2px rgba(37, 33, 34, 0.03);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-antigravity:hover {
+  border-color: rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px -4px rgba(37, 33, 34, 0.06);
+}
+
+/* React Flow Warm Theme Styling */
+.react-flow__renderer {
+  background-color: #F4F0EC !important;
+}
+
+.react-flow__node {
+  border-radius: 0.75rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+  background: #7F52FF;
+  border: 2px solid #FFFFFF;
+}
+
+.react-flow__edge-path {
+  stroke: #BDB7AB;
+  stroke-width: 1.5;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #7F52FF;
+  stroke-width: 2.5;
+}
+
+/* Code block highlight */
+.code-inline {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8125rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.375rem;
+  background-color: rgba(0, 0, 0, 0.04);
+  color: #252122;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
