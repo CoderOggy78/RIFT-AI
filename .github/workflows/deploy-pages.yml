@@ -34,7 +34,7 @@ jobs:
 
       - name: Build Web Application
         env:
-          VITE_BASE_PATH: /RIFT/
+          VITE_BASE_PATH: /RIFT-AI/
         run: |
           cd apps/web
           npm run build
